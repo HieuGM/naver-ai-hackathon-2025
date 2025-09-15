@@ -1,13 +1,5 @@
-[![Review Assignment Due Date](https://classroom.g### c. Unique Features (What's special about this app?) 
 
-**Điểm đặc biệt:**
-- **Giao diện Việt hóa hoàn toàn**: Thiết kế phù hợp với sinh viên Việt Nam
-- **4 góc nhìn khác nhau**: Cùng dữ liệu được hiển thị qua 4 interface khác nhau
-- **Pomodoro Timer tích hợp**: Công cụ tập trung với âm thanh thông báo
-- **Analytics thông minh**: Thống kê năng suất theo tuần, tháng với biểu đồ trực quan
-- **Dark Mode**: Giao diện tối bảo vệ mắt khi học ban đêm
-- **Responsive Design**: Hoạt động mượt mà trên mọi thiết bị
-- **Automatic Data Seeding**: Tự động tạo dữ liệu mẫu phong phúub.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/YHSq4TPZ)
+
 # To-Do App – Preliminary Assignment Submission
 ⚠️ Please complete **all sections marked with the ✍️ icon** — these are required for your submission.
 
@@ -59,7 +51,14 @@
 
 ### c. Unique Features (What’s special about this app?) 
 
-✍️ [Write your content here]
+**Điểm đặc biệt:**
+- **Giao diện Việt hóa hoàn toàn**: Thiết kế phù hợp với sinh viên Việt Nam
+- **4 góc nhìn khác nhau**: Cùng dữ liệu được hiển thị qua 4 interface khác nhau
+- **Pomodoro Timer tích hợp**: Công cụ tập trung với âm thanh thông báo
+- **Analytics thông minh**: Thống kê năng suất theo tuần, tháng với biểu đồ trực quan
+- **Dark Mode**: Giao diện tối bảo vệ mắt khi học ban đêm
+- **Responsive Design**: Hoạt động mượt mà trên mọi thiết bị
+- **Automatic Data Seeding**: Tự động tạo dữ liệu mẫu phong phú
 
 ### d. Technology Stack and Implementation Methods
 
